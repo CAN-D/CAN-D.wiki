@@ -1,14 +1,14 @@
 <ul>
   <li>Documentation
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Sub-page<\a></li>
+      <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Sub-page two<\a></li>
     </ul>
   </li>
   <li>Resources
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Sub-page<\a></li>
+      <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Sub-page two<\a></li>
     </ul>
   </li>
 </ul>
