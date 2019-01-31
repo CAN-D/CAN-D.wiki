@@ -2,10 +2,10 @@
   <li>Documentation
     <ul>
       <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Sub-page<\a></li>
-      <ul>User Interface
+      <li>User Interface
             <li>Wireframes</li>
-      </ul>
-    </ul>
+      </li>
+    </li>
   </li>
   <li>Resources
     <ul>
